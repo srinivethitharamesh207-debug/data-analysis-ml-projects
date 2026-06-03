@@ -1,0 +1,51 @@
+Order_ID,Customer_Name,Age,Gender,City,Category,Product,Quantity,Unit_Price,Total_Price,Order_Date,Rating
+1001,Arjun Kumar,28,Male,Chennai,Electronics,Laptop,1,55000,55000,2024-01-05,4.5
+1002,Priya Sharma,35,Female,Mumbai,Clothing,Saree,2,1500,3000,2024-01-07,5.0
+1003,Rahul Verma,,Male,Delhi,Electronics,Phone,1,25000,25000,2024-01-08,3.8
+1004,Anjali Singh,29,Female,Bangalore,Beauty,Face Cream,3,500,1500,2024-01-10,4.2
+1005,Karthik R,42,Male,Chennai,Electronics,Laptop,2,55000,110000,2024-01-11,4.7
+1006,Meena Devi,31,Female,Hyderabad,Clothing,Kurta,4,800,3200,2024-01-12,4.0
+1007,Suresh B,55,Male,Coimbatore,Home,Mixer,1,3500,3500,2024-01-14,3.5
+1008,Deepa Nair,27,,Kochi,Beauty,Lipstick,2,300,600,2024-01-15,4.8
+1009,Vikram Patel,38,Male,Ahmedabad,Electronics,Tablet,1,18000,18000,2024-01-16,4.1
+1010,Lakshmi T,45,Female,Chennai,Home,Pressure Cooker,1,2200,2200,2024-01-18,4.3
+1011,Manoj K,33,Male,Pune,Electronics,Phone,1,25000,25000,2024-01-19,3.9
+1012,Sunita Rao,26,Female,Bangalore,Clothing,Jeans,2,1200,2400,2024-01-20,4.6
+1013,Arun M,50,Male,Madurai,Home,Fan,2,1800,3600,2024-01-21,3.7
+1014,Kavya P,22,Female,Chennai,Beauty,Shampoo,5,250,1250,2024-01-22,4.4
+1015,Ravi Shankar,60,,Chennai,Electronics,TV,1,35000,35000,2024-01-23,4.9
+1016,Nithya K,34,Female,Salem,Clothing,Dress,3,900,2700,2024-01-25,4.1
+1017,Balu R,28,Male,Trichy,Home,Chair,1,5000,5000,2024-01-26,3.8
+1018,Pooja S,31,Female,Mumbai,Beauty,Perfume,1,1200,1200,2024-01-27,4.5
+1019,Ganesh V,47,Male,Delhi,Electronics,Laptop,1,55000,55000,2024-01-28,4.2
+1020,Revathi M,29,Female,Hyderabad,Clothing,Saree,1,2000,2000,2024-01-29,4.7
+1021,Arjun Kumar,28,Male,Chennai,Electronics,Laptop,1,55000,55000,2024-01-05,4.5
+1022,Suresh B,55,Male,Coimbatore,Home,Mixer,1,3500,3500,2024-01-14,3.5
+1023,Dinesh C,36,Male,Bangalore,Electronics,Phone,2,25000,50000,2024-02-01,4.0
+1024,Saranya R,,Female,Chennai,Beauty,Moisturizer,3,400,1200,2024-02-02,4.3
+1025,Mani K,41,Male,Madurai,Home,Table,1,7500,7500,2024-02-03,3.9
+1026,Preethi A,25,Female,Coimbatore,Clothing,Top,4,600,2400,2024-02-04,4.6
+1027,Senthil P,52,Male,Trichy,Electronics,TV,1,35000,35000,2024-02-05,4.8
+1028,Uma Devi,38,Female,Salem,Home,Sofa,1,15000,15000,2024-02-06,4.2
+1029,Karthi N,30,Male,Chennai,Electronics,Headphones,2,2500,5000,2024-02-07,4.4
+1030,Bhavani S,44,Female,Kochi,Clothing,Blouse,3,700,2100,2024-02-08,4.1
+1031,Vijay R,27,Male,Mumbai,Electronics,Phone,1,25000,999999,2024-02-09,3.7
+1032,Anitha M,33,Female,Bangalore,Beauty,Face Wash,2,350,700,2024-02-10,4.5
+1033,Murugan P,48,Male,Chennai,Home,Water Purifier,1,12000,12000,2024-02-11,4.6
+1034,Kavitha L,29,Female,Hyderabad,Clothing,Kurta,2,900,1800,2024-02-12,4.3
+1035,Selvam K,39,Male,Madurai,Electronics,Laptop,1,55000,55000,2024-02-13,4.7
+1036,Jaya R,55,Female,Delhi,Home,Washing Machine,1,28000,28000,2024-02-14,4.9
+1037,Prasad N,31,Male,Pune,Clothing,Shirt,3,800,2400,2024-02-15,4.0
+1038,Malathi V,26,Female,Chennai,Beauty,Sunscreen,4,300,1200,2024-02-16,4.2
+1039,Balaji S,43,Male,Trichy,Electronics,Tablet,1,18000,18000,2024-02-17,4.1
+1040,Shanthi K,35,Female,Coimbatore,Home,Blender,1,3000,3000,2024-02-18,3.8
+1041,Deepak R,24,Male,Bangalore,Electronics,Phone,1,25000,25000,2024-02-19,4.4
+1042,Geetha M,50,Female,Mumbai,Clothing,Saree,2,2500,5000,2024-02-20,4.7
+1043,Krishnan V,37,Male,Chennai,Home,Iron Box,2,1500,3000,2024-02-21,3.9
+1044,Nirmala S,42,Female,Hyderabad,Beauty,Hair Oil,3,200,600,2024-02-22,4.0
+1045,Subramaniam P,58,Male,Madurai,Electronics,TV,1,35000,35000,2024-02-23,4.5
+1046,Vasantha K,33,Female,Salem,Clothing,Dress,2,1100,2200,2024-02-24,4.3
+1047,Ramesh T,46,Male,Trichy,Home,Refrigerator,1,22000,22000,2024-02-25,4.8
+1048,Padma R,28,Female,Chennai,Beauty,Mascara,2,450,900,2024-02-26,4.1
+1049,Siva K,35,Male,Coimbatore,Electronics,Headphones,3,2500,7500,2024-02-27,4.6
+1050,Indira M,47,Female,Bangalore,Home,Dining Table,1,18000,18000,2024-02-28,4.4
